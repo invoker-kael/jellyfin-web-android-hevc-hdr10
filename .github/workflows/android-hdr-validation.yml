@@ -3,7 +3,7 @@ name: Android HDR validation
 on:
   push:
     branches:
-      - codex/android-hevc-hdr10-policy
+      - android-hevc-hdr10-policy
 
 permissions: {}
 
